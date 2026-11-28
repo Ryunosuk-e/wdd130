@@ -75,6 +75,10 @@ header img {
     font-size: 0.9rem;
 }
 
+nav {
+    text-decoration: none;
+}
+
 .navigation a:hover {
     color: tomato;
     text-decoration: underline;
@@ -132,6 +136,7 @@ h2 {
 }
 
 .hero article img {
+    float: right;
     width: 120px;
     height: auto;
     order: 1;
@@ -210,6 +215,10 @@ footer {
     display: flex;
     gap: 10px;
     align-items: center;
+}
+
+.socialmedia a {
+    text-decoration: none;
 }
 
 footer img {
