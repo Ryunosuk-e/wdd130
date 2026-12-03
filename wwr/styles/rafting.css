@@ -7,6 +7,17 @@
     /* dark slate blue */
     --accent2-color: #e9c46a;
     /* light golden yellow */
+    --light-color: #ffffff;
+    --dark-text-color: #1b313a;
+    --muted-text-color: #4a4a4a;
+    --surface-color: #f4f4f4;
+    --map-bg-color: #e5e5e5;
+    --button-bg-color: #e6e6e6;
+    --border-light-color: #cccccc;
+    --border-medium-color: #888888;
+    --border-dark-color: #000000;
+    --hero-heading-bg: rgb(38 70 83 / 0.88);
+    --hero-article-bg: rgb(244 162 97 / 0.92);
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -20,6 +31,7 @@
 body {
     font-family: var(--body-font);
     color: var(--accent1-color);
+    background-color: var(--light-color);
 }
 
 header,
@@ -34,8 +46,9 @@ header {
     display: grid;
     grid-template-columns: 0.7fr 1.3fr;
     align-items: center;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid var(--border-light-color);
     max-width: 1000px;
+    color: var(--light-color);
     background-color: var(--accent1-color);
 }
 
@@ -58,7 +71,7 @@ header img {
 .navigation li {
     flex: 1 1 auto;
     padding: 0 1px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--border-light-color);
     border-collapse: collapse;
     text-align: center;
 }
@@ -69,7 +82,8 @@ header img {
 
 .navigation a {
     display: block;
-    color: #ccc;
+    color: var(--light-color);
+    background-color: var(--accent1-color);
     padding: 6px;
     text-decoration: none;
     font-size: 0.9rem;
@@ -80,7 +94,8 @@ nav {
 }
 
 .navigation a:hover {
-    color: tomato;
+    color: var(--accent2-color);
+    background-color: var(--accent1-color);
     text-decoration: underline;
 }
 
@@ -88,6 +103,7 @@ h1,
 h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
+    background-color: var(--light-color);
 }
 
 .hero {
@@ -106,14 +122,13 @@ h2 {
     width: 100%;
     padding: 16px;
     text-align: center;
-    opacity: 0.8;
-    background-color: var(--accent1-color);
-    color: #fff;
+    background-color: var(--hero-heading-bg);
+    color: var(--light-color);
 }
 
 h2 {
     background-color: var(--accent2-color);
-    color: #fff;
+    color: var(--accent1-color);
     font-weight: bolder;
     text-align: center;
     padding: 6px 0;
@@ -125,9 +140,8 @@ h2 {
     left: 5%;
     width: 90%;
     padding: 12px;
-    background-color: var(--secondary-color);
-    opacity: 0.85;
-    color: #fff;
+    background-color: var(--hero-article-bg);
+    color: var(--dark-text-color);
     font-size: 0.9rem;
     line-height: 1.5;
     display: flex;
@@ -163,6 +177,8 @@ h2 {
 .history-content p {
     font-size: 0.9rem;
     line-height: 1.5;
+    color: var(--accent1-color);
+    background-color: var(--light-color);
 }
 
 .adventures {
@@ -191,12 +207,13 @@ h2 {
     font-size: 0.8rem;
     padding: 4px 0;
     color: var(--accent1-color);
+    background-color: var(--light-color);
 }
 
 footer {
     background-color: var(--accent1-color);
-    border-top: 1px solid #000;
-    color: #fff;
+    border-top: 1px solid var(--border-dark-color);
+    color: var(--light-color);
     margin-top: 16px;
 }
 
@@ -210,7 +227,8 @@ footer {
 .footer_content p {
     grid-column: 2;
     text-align: center;
-    color: #fff;
+    color: var(--light-color);
+    background-color: var(--accent1-color);
 }
 
 .socialmedia {
@@ -232,17 +250,23 @@ footer img {
 .company-info {
     text-align: center;
     margin: 24px auto;
+    color: var(--accent1-color);
+    background-color: var(--light-color);
 }
 
 .company-info h1 {
     font-size: 1.8rem;
     margin-bottom: 8px;
+    color: var(--primary-color);
+    background-color: var(--light-color);
 }
 
 .company-info p {
     font-weight: 600;
     line-height: 1.5;
     font-size: 0.95rem;
+    color: var(--accent1-color);
+    background-color: var(--light-color);
 }
 
 .contact-grid {
@@ -256,9 +280,9 @@ footer img {
 .map-container iframe {
     width: 100%;
     height: 340px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--border-light-color);
     display: block;
-    background-color: #e5e5e5;
+    background-color: var(--map-bg-color);
 }
 
 .contact-form {
@@ -266,6 +290,8 @@ footer img {
     flex-direction: column;
     gap: 12px;
     font-size: 0.9rem;
+    color: var(--accent1-color);
+    background-color: var(--light-color);
 }
 
 .form-row {
@@ -296,10 +322,12 @@ footer img {
 .contact-form textarea {
     width: 100%;
     padding: 8px;
-    border: 1px solid #888;
+    border: 1px solid var(--border-medium-color);
     border-radius: 3px;
     font-family: var(--body-font);
     font-size: 0.9rem;
+    color: var(--accent1-color);
+    background-color: var(--light-color);
 }
 
 .form-message {
@@ -317,9 +345,9 @@ footer img {
 .contact-form button {
     width: 100%;
     padding: 10px;
-    background-color: #e6e6e6;
+    background-color: var(--button-bg-color);
     color: var(--accent1-color);
-    border: 1px solid #888;
+    border: 1px solid var(--border-medium-color);
     border-radius: 3px;
     font-size: 0.95rem;
     font-weight: 600;
@@ -328,18 +356,19 @@ footer img {
 
 .contact-form button:hover {
     background-color: var(--accent1-color);
-    color: #fff;
+    color: var(--light-color);
 }
 
 .employees {
-    background-color: #f4f4f4;
-    border: 1px solid #888;
+    background-color: var(--surface-color);
+    color: var(--accent1-color);
+    border: 1px solid var(--border-medium-color);
     padding: 16px 24px 24px;
     margin: 24px 0;
 }
 
 .employees h2 {
-    background-color: transparent;
+    background-color: var(--surface-color);
     color: var(--accent1-color);
     padding: 0 0 16px;
     font-size: 1.4rem;
@@ -362,7 +391,7 @@ footer img {
     object-fit: cover;
     display: block;
     margin: 0 auto 8px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--border-light-color);
 }
 
 .employee-profiles figcaption {
@@ -371,14 +400,18 @@ footer img {
     gap: 2px;
     font-size: 0.85rem;
     color: var(--accent1-color);
+    background-color: var(--surface-color);
 }
 
 .employee-name {
     font-weight: 700;
     font-size: 0.95rem;
+    color: var(--accent1-color);
+    background-color: var(--surface-color);
 }
 
 .employee-title {
     font-size: 0.8rem;
-    color: #555;
+    color: var(--muted-text-color);
+    background-color: var(--surface-color);
 }
